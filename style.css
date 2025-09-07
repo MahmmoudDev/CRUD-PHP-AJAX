@@ -1,0 +1,194 @@
+/* --- Base Styles (Already Provided) --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #eef2f7;
+    display: flex;
+    flex-direction: column;
+    direction: rtl;
+    align-items: center;
+    padding: 40px;
+    margin: 0;
+}
+
+.form-container {
+    background: #fff;
+    padding: 30px 35px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    width: 350px;
+    margin-bottom: 30px;
+}
+
+.form-container h2 {
+    margin-bottom: 25px;
+    font-size: 24px;
+    text-align: center;
+    color: #2c3e50;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 15px;
+    color: #34495e;
+}
+
+.form-group input {
+    width: 100%;
+    margin-bottom: 5px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    font-size: 14px;
+    transition: border 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #4a90e2;
+    outline: none;
+}
+
+.submit-btn {
+    width: 97%;
+    padding: 12px;
+    background: #4a90e2;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.submit-btn:hover {
+    background: #357ab7;
+    transform: translateY(-2px);
+}
+
+.error-message {
+    color: red;
+    font-size: 0.85em;
+    margin-top: 3px;
+    display: block;
+}
+
+table {
+    width: 90%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background: #fff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+table th,
+table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+    font-size: 14px;
+}
+
+table th {
+    background: #4a90e2;
+    color: white;
+    font-weight: 600;
+}
+
+.btn-delete,
+.btn-Edite {
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    transition: background 0.3s, transform 0.2s;
+}
+
+.btn-delete {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.btn-delete:hover {
+    background-color: #c0392b;
+    transform: translateY(-2px);
+}
+
+.btn-Edite {
+    background-color: #3498db;
+    color: white;
+}
+
+.btn-Edite:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+}
+
+/* --- Responsive Media Queries --- */
+
+/* For tablets */
+@media (max-width: 992px) {
+    .form-container {
+        width: 80%;
+        padding: 25px;
+    }
+
+    table {
+        width: 95%;
+        font-size: 13px;
+    }
+
+    .btn-delete,
+    .btn-Edite {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+}
+
+/* For mobile devices */
+@media (max-width: 576px) {
+    body {
+        padding: 20px;
+    }
+
+    .form-container {
+        width: 100%;
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    .form-container h2 {
+        font-size: 20px;
+    }
+
+    table {
+        width: 100%;
+        font-size: 12px;
+    }
+
+    table th,
+    table td {
+        padding: 8px;
+    }
+
+    .btn-delete,
+    .btn-Edite {
+        padding: 5px 10px;
+        font-size: 11px;
+    }
+
+    .submit-btn {
+        width: 100%;
+        padding: 10px;
+        font-size: 15px;
+    }
+}
